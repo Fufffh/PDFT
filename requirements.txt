@@ -1,0 +1,2 @@
+# Installs only the Lite app and its local, patched BabelDOC engine.
+.
